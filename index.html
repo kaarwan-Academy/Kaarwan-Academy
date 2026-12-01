@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaarwan Academy Nall</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#faf8f1;color:#263447;line-height:1.7}
+header{background:#10243d;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h2{color:#d5ad60}
+nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
+.hero{background:linear-gradient(135deg,#10243d,#244b68);color:white;text-align:center;padding:85px 20px}
+.hero h1{font-size:clamp(36px,7vw,60px);line-height:1.2;margin:18px}
+.hero span{color:#d5ad60}
+.hero p{max-width:650px;margin:15px auto 25px}
+.btn{display:inline-block;background:#d5ad60;color:#10243d;padding:12px 24px;border-radius:6px;text-decoration:none;font-weight:bold}
+section{padding:60px 7%}
+.heading{text-align:center;margin-bottom:30px;color:#10243d}
+.about{max-width:800px;text-align:center;margin:auto}
+.skills{background:white}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.card{background:#faf8f1;padding:25px;text-align:center;border-bottom:3px solid #d5ad60;border-radius:8px}
+.card h3{color:#10243d;margin:10px}
+.approach{background:#f0ede4;text-align:center}
+.formbox{max-width:650px;margin:auto;background:white;padding:25px;border-radius:10px}
+label{display:block;margin-top:12px;font-weight:bold;color:#10243d}
+input,select,textarea{width:100%;padding:12px;margin-top:5px;border:1px solid #ccc;border-radius:5px;font-size:16px}
+button{width:100%;padding:14px;margin-top:20px;background:#10243d;color:white;border:0;border-radius:5px;font-size:16px}
+.contact{background:#10243d;color:white;text-align:center}
+.contact h2{color:#d5ad60}
+.contact a{color:#d5ad60}
+footer{background:#091727;color:white;text-align:center;padding:20px;font-size:13px}
+@media(max-width:600px){header{justify-content:center;gap:12px}nav{text-align:center}nav a{display:inline-block;margin:5px}}
+</style>
+</head>
+<body>
+
+<header>
+<h2>KAARWAN ACADEMY</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#learning">Learning</a>
+<a href="#admission">Admission</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<p>WELCOME TO KAARWAN ACADEMY NALL</p>
+<h1>Learn Today.<br><span>Lead Tomorrow.</span></h1>
+<p>Build confidence, improve your English and prepare yourself for a brighter future.</p>
+<a class="btn" href="#admission">Apply for Admission</a>
+</section>
+
+<section id="about">
+<h2 class="heading">About Our Academy</h2>
+<div class="about">
+<p>Kaarwan Academy Nall is an English language academy located in Nall, Khuzdar, Balochistan, Pakistan.</p>
+<p>Our mission is to help students develop communication skills, confidence and knowledge through quality education and purposeful learning.</p>
+<h3 style="color:#a47b35;margin-top:20px">Committed to Educate.</h3>
+</div>
+</section>
+
+<section class="skills" id="learning">
+<h2 class="heading">Our Learning Focus</h2>
+<div class="grid">
+<div class="card"><div>🗣️</div><h3>Speaking</h3><p>Improve communication and speaking confidence.</p></div>
+<div class="card"><div>✍️</div><h3>Writing</h3><p>Develop grammar, vocabulary and writing skills.</p></div>
+<div class="card"><div>📖</div><h3>Reading</h3><p>Build comprehension and reading ability.</p></div>
+<div class="card"><div>🎧</div><h3>Listening</h3><p>Improve understanding and listening skills.</p></div>
+</div>
+</section>
+
+<section class="approach">
+<h2 class="heading">Research-Based Learning</h2>
+<p>We encourage curiosity, independent thinking, practical activities and continuous improvement to make learning meaningful.</p>
+</section>
+
+<section id="admission">
+<h2 class="heading">Admission Inquiry</h2>
+<div class="formbox">
+<p>Interested in joining Kaarwan Academy? Send us your admission inquiry through WhatsApp.</p>
+<form id="admissionForm">
+<label>Student Name</label>
+<input id="studentName" required placeholder="Enter your full name">
+<label>Phone Number</label>
+<input id="phone" required type="tel" placeholder="Your phone number">
+<label>Gender</label>
+<select id="gender" required>
+<option value="">Select gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+<label>Course</label>
+<select id="course" required>
+<option value="">Select a course</option>
+<option>Spoken English</option>
+<option>English Grammar</option>
+<option>English Language Skills</option>
+<option>Other</option>
+</select>
+<label>Education</label>
+<input id="education" placeholder="Your education">
+<label>Address</label>
+<textarea id="address" placeholder="Your address"></textarea>
+<button type="submit">Send Admission Inquiry</button>
+</form>
+<p style="font-size:13px;margin-top:12px">Your inquiry will open in WhatsApp for you to send. It is not yet connected to the online admissions spreadsheet.</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Kaarwan Academy</h2>
+<p>📍 Nall, Khuzdar, Balochistan, Pakistan</p>
+<p>📱 WhatsApp: <a href="https://wa.me/923332721194">0333 2721194</a></p>
+<p>We look forward to welcoming you!</p>
+</section>
+
+<footer>
+<p>© 2026 Kaarwan Academy Nall. All Rights Reserved.</p>
+<p>Committed to Educate.</p>
+</footer>
+
+<script>
+document.getElementById("admissionForm").addEventListener("submit",function(e){
+e.preventDefault();
+const name=document.getElementById("studentName").value;
+const phone=document.getElementById("phone").value;
+const gender=document.getElementById("gender").value;
+const course=document.getElementById("course").value;
+const education=document.getElementById("education").value;
+const address=document.getElementById("address").value;
+const message="Kaarwan Academy Admission Inquiry%0A"+
+"Student Name: "+encodeURIComponent(name)+"%0A"+
+"Phone: "+encodeURIComponent(phone)+"%0A"+
+"Gender: "+encodeURIComponent(gender)+"%0A"+
+"Course: "+encodeURIComponent(course)+"%0A"+
+"Education: "+encodeURIComponent(education)+"%0A"+
+"Address: "+encodeURIComponent(address);
+window.open("https://wa.me/923332721194?text="+message,"_blank");
+});
+</script>
+
+</body>
+</html>
